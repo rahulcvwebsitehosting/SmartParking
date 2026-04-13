@@ -1,0 +1,7 @@
+{
+  "name": "Smart Land Parking Platform",
+  "description": "A marketplace connecting landowners with drivers for hourly private land parking across India.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
